@@ -25,6 +25,7 @@ I'm looking for a cybersecurity internship or a junior SOC analyst role. I'm ava
 
 ## Toolbox
 - **Security:** SIEM and log analysis · incident response · firewalls and IDS/IPS · vulnerability assessment · OWASP Top 10 · Wireshark · Nmap · Burp Suite · Metasploit · Kali Linux
+- **Detection and DevSecOps:** Wazuh · Sigma · CodeQL · Semgrep · Trivy · GitHub Actions · Docker
 - **Code and systems:** Python · Bash · Linux · SQL · Git
 
 ## Education
