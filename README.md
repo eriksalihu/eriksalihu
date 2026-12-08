@@ -10,6 +10,7 @@ I'm looking for a cybersecurity internship or a junior SOC analyst role. I'm ava
 |---|---|---|
 | [log-sentinel](https://github.com/eriksalihu/log-sentinel) | Python command-line tool that finds SSH brute force, password spraying and web attack patterns in Linux auth logs and web access logs | Log analysis, detection logic, MITRE ATT&CK mapping, Python, pytest, CI |
 | [soc-playbooks](https://github.com/eriksalihu/soc-playbooks) | Six tier-1 SOC alert scenarios, each with an original Sigma detection rule and a step-by-step response playbook | Sigma rules, detection engineering, alert triage, incident response, MITRE ATT&CK mapping |
+| [soc-home-lab](https://github.com/eriksalihu/soc-home-lab) | Wazuh + Sysmon home lab design: custom detection rules mapped to MITRE ATT&CK, an Atomic Red Team test plan and alert-summary tooling. Lab build and test results in progress | Wazuh, Sysmon, detection engineering, MITRE ATT&CK, Python, CI |
 | [phish-triage](https://github.com/eriksalihu/phish-triage) | Offline Python tool that scores .eml files for phishing risk, explains every point and lists defanged indicators for the ticket | Email header analysis, phishing triage, indicator extraction, Python, pytest, CI |
 | [security-writeups](https://github.com/eriksalihu/security-writeups) | Lab writeups and case studies of real findings in my projects, each with a detection and defence section; a CI checker blocks real flags and secrets | Technical writing, alert triage, Python, CI |
 
